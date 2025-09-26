@@ -1,5 +1,27 @@
 # React + Vite
 
+# JeevanCare
+
+**JeevanCare** is a modern healthcare web application designed to bring medical assistance closer to users. It integrates **React**, **AI chatbot**, **WebRTC video calls**, and **Firebase backend** to provide a seamless telemedicine experience.
+
+---
+
+## Features
+
+- **React Frontend**: Responsive and interactive user interface.
+- **AI Chatbot**: Provides automated symptom checking and health guidance.
+- **WebRTC Video Calls**: Real-time consultation with doctors.
+- **Firebase Backend**: Handles authentication, database, and storage.
+
+---
+
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/iAmAbhi27/jeevancare.git
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
